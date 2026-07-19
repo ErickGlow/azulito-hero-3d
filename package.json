@@ -1,0 +1,14 @@
+{
+  "name": "azulito-hero-3d",
+  "description": "A standalone 3D hero component (React Three Fiber) — drop into any React/Next.js project.",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "three": "^0.165.0",
+    "@react-three/fiber": "^8.16.0",
+    "@react-three/drei": "^9.108.0",
+    "@react-three/postprocessing": "^2.16.0"
+  }
+}
